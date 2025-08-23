@@ -27,3 +27,21 @@ Parametry:
 - `--arrivals [fixed|exp]`: režim příchodů (default fixed)
 - `--service [uniform|normal]`: režim dob jídel (default uniform)
 - `--seed <long>`: seed pro RNG
+
+## Gradle / IntelliJ IDEA
+
+- Otevři složku projektu `canteen-sim` v IntelliJ IDEA jako **Gradle projekt** (detekuje `build.gradle`).
+- Spuštění z Gradlu:
+
+```bash
+# spuštění aplikace
+./gradlew run --args='--seats 30 --duration 60'   # pokud je wrapper dostupný
+# nebo pomocí lokálního Gradlu
+gradle run --args='--seats 30 --duration 60'
+```
+
+- Ruční běh bez Gradlu:
+
+```bash
+./run.sh --seats 30 --duration 60
+```

@@ -2,5 +2,5 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p out
-javac -d out $(find src -name "*.java")
+javac -d out $(find src/main/java -name "*.java")
 java -cp out sim.Main "$@"
